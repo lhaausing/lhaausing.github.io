@@ -1,0 +1,10 @@
+---
+layout: homepage
+---
+
+<p><a href="{{ '/blog/' | relative_url }}">← <span lang="en">All posts</span> / <span lang="zh-CN">全部文章</span></a></p>
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
+  {{ content }}
+</article>

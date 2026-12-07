@@ -22,6 +22,11 @@ Before joining the ELLIS PhD program, I finished my master's degree at [Center f
 - **[Aug. 2024]** I attended ACL 2024 in Bangkok, Thailand.
 - **[July 2024]** I finished my ELLIS PhD exchange at IT with amazing people to work with and talk to!
 
+## Blog / 个人博客
+
+{% include blog-posts.html limit=3 %}
+
+[All posts / 全部文章]({{ '/blog/' | relative_url }})
 
 {% include_relative _includes/publications.md %}
 

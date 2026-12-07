@@ -1,0 +1,12 @@
+{% if site.posts.size > 0 %}
+<ul>
+  {% for post in site.posts limit:include.limit %}
+  <li>
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y-%m-%d" }}</time>
+    · <a href="{{ post.url | relative_url }}"{% if post.lang %} lang="{{ post.lang | escape }}"{% endif %}>{{ post.title | escape }}</a>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>No posts yet. / <span lang="zh-CN">暂无文章。</span></p>
+{% endif %}

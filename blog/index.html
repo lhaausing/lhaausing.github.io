@@ -1,0 +1,11 @@
+---
+layout: homepage
+title: Blog / 个人博客
+description: Personal blog of Haau-Sing Li / 李效丞的个人博客
+permalink: /blog/
+---
+
+<p><a href="{{ '/' | relative_url }}">← Home / <span lang="zh-CN">主页</span></a></p>
+<h1>Blog / <span lang="zh-CN">个人博客</span></h1>
+
+{% include blog-posts.html limit=site.posts.size %}
