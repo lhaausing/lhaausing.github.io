@@ -1,11 +1,82 @@
 main:
 
-  - title: "DOCE: Finding the Sweet Spot for Execution-Based Code Generation"
-    authors: <strong>Haau-Sing Li</strong>, Patrick Fernandes, Iryna Gurevych, André F. T. Martins
+  - title: "DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting"
+    authors: <strong>Haau-Sing Li</strong>, Ruizhe Jiang, Yongchi Zhao, Xiaosen Zheng, Man Ho Lam, Hongxin Li, Junhang Cheng, Tianyu Zheng, Jian Yang, Bryan Dai
+    conference_short: EACL 2027
+    conference: Proceedings of the 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL), 2027.
+    pdf: https://arxiv.org/pdf/2612.05203
+    code: https://github.com/lhaausing/decor
+    notes: Main Conference (13% acceptance rate)
+    image: ./assets/img/decor.png
+
+  - title: "SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades"
+    authors: Man Ho Lam, Chaozheng Wang, Hange Liu, Jingyu Xiao, <strong>Haau-Sing Li</strong>, Jen-tse Huang, Terry Yue Zhuo, Michael R. Lyu
+    conference_short: NeurIPS 2026
+    conference: Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS), 2026. (Evaluations & Datasets Track)
+    pdf: https://arxiv.org/pdf/2605.14415
+    code: https://github.com/CUHK-ARISE/SWE-Chain
+    others: <a href="https://huggingface.co/datasets/mhlam/SWE-Chain" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Dataset</a>
+    image: ./assets/img/swe_chain.png
+
+  - title: "IQuest-Q1: Advancing Foundation Capabilities for Agentic CLI Systems"
+    authors: IQuest Research (incl. <strong>Xiaocheng Li</strong>)
     conference_short: Preprint
-    conference: Preprint
-    pdf: https://arxiv.org/pdf/2408.13745
+    conference: Technical Report, arXiv:2610.30949, 2026.
+    pdf: https://arxiv.org/pdf/2610.30949
+    code: https://github.com/IQuestLab/IQuest-Q1
+    others: <a href="https://huggingface.co/IQuestLab/IQuest-Q1" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Model</a>
+    image: ./assets/img/iquest_q1.png
+
+  - title: "InCoder-32B-Thinking: Industrial Code World Model for Thinking"
+    authors: Jian Yang, Wei Zhang, Jiajun Wu, Junhang Cheng, Tuney Zheng, Fanglin Xu, William Grant, Linzheng Chai, Yaxin Du, <strong>Haau-Sing Li</strong>, et al.
+    conference_short: EMNLP 2026
+    conference: Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026.
+    pdf: https://aclanthology.org/2026.emnlp-main.1827.pdf
+    code: https://github.com/CSJianYang/Industrial-Coder
+    others: <a href="https://huggingface.co/Multilingual-Multimodal-NLP/IndustrialCoder" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Model</a>
+    image: ./assets/img/incoder_thinking.png
+
+  - title: "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement"
+    authors: Siwei Wu*, Jincheng Ren*, Yizhi Li, <strong>Haau-Sing Li</strong>, Chengran Yang, Xudong Ma, Yuxuan Zhang, Weicheng Gu, Jian Yang, Riza Batista-Navarro, Chuanyi Zhang, Xianglong Liu, Ming Zhou, Bryan Dai, Chenghua Lin
+    conference_short: Preprint
+    conference: Preprint, arXiv:2609.14857, 2026.
+    pdf: https://arxiv.org/pdf/2609.14857
+    code: https://github.com/IQuestLab/ModularRSI
+    image: ./assets/img/modular_rsi.png
+
+  - title: "CyberFactory: Scaling Cyber Security Capabilities with Instances from the Wild"
+    authors: Jian Yang, <strong>Haau-Sing Li</strong>, Shawn Guo, Zixi Zhao, Yibo Tan, Jiajun Wu, Aishan Liu, Zhoujun Li, Xianglong Liu, Tianyu Zheng, Bryan Dai, Chengran Yang, Weifeng Lv
+    conference_short: Preprint
+    conference: Preprint, arXiv:2608.23181, 2026.
+    pdf: https://arxiv.org/pdf/2608.23181
+    code: https://github.com/CSJianYang/CyberFactory
+    others: <a href="https://huggingface.co/collections/Multilingual-Multimodal-NLP/cyberfactory" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HuggingFace</a>
+    image: ./assets/img/cyberfactory.png
+
+  - title: "LoopCoder-v2: Only Loop Once for Efficient Test-Time Computation Scaling"
+    authors: Jian Yang, Shawn Guo, Wei Zhang, Tianyu Zheng, Yaxin Du, <strong>Haau-Sing Li</strong>, Jiajun Wu, Yue Song, Yan Xing, Qingsong Cai, Zelong Huang, Chuan Hao, Ran Tao, Xianglong Liu, Wayne Xin Zhao, Mingjie Tang, Weifeng Lv, Ming Zhou, Bryan Dai
+    conference_short: Preprint
+    conference: Preprint, arXiv:2606.18023, 2026.
+    pdf: https://arxiv.org/pdf/2606.18023
+    others: <a href="https://huggingface.co/Multilingual-Multimodal-NLP/LoopCoder-V2" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Model</a>
+    image: ./assets/img/loopcoder_v2.png
+
+  - title: "InCoder-32B: Code Foundation Model for Industrial Scenarios"
+    authors: Jian Yang, Wei Zhang, Jiajun Wu, Junhang Cheng, Shawn Guo, Haowen Wang, Weicheng Gu, Yaxin Du, <strong>Haau-Sing (Joseph) Li</strong>, et al.
+    conference_short: Preprint
+    conference: Preprint, arXiv:2603.16790, 2026.
+    pdf: https://arxiv.org/pdf/2603.16790
+    code: https://github.com/CSJianYang/Industrial-Coder
+    others: <a href="https://huggingface.co/Multilingual-Multimodal-NLP/IndustrialCoder" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Model</a>
+    image: ./assets/img/incoder.png
+
+  - title: "Formalizing Test-Time Compute for Function-Level Code Generation"
+    authors: <strong>Haau-Sing Li</strong>, Patrick Fernandes, Iryna Gurevych, André F. T. Martins
+    conference_short: IJCNLP-AACL 2025
+    conference: Findings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (IJCNLP-AACL), 2025.
+    pdf: https://aclanthology.org/2025.findings-ijcnlp.70.pdf
     code: https://github.com/deep-spin/doce
+    others: <a href="https://arxiv.org/abs/2408.13745" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">arXiv (DOCE)</a>
     image: ./assets/img/doce.png
 
   - title: "Reranking Laws for Language Generation: A Communication-Theoretic Perspective"
@@ -13,10 +84,11 @@ main:
     conference_short: NeurIPS 2024
     conference: Thirty-Eighth Annual Conference on Neural Information Processing Systems, 2024. (Spotlight)
     pdf: https://arxiv.org/pdf/2409.07131
+    code: https://github.com/deep-spin/reranking-laws
     image: ./assets/img/reranking_laws.png
 
   - title: "Uncertainty in Natural Language Generation: From Theory to Applications"
-    authors: Joris Baan*, Nico Daheim*, Evgenia Ilia1*, Dennis Ulmer*, <strong>Haau-Sing Li</strong>, Raquel Fernández, Barbara Plank, Rico Sennrich, Chrysoula Zerva, Wilker Aziz
+    authors: Joris Baan*, Nico Daheim*, Evgenia Ilia*, Dennis Ulmer*, <strong>Haau-Sing Li</strong>, Raquel Fernández, Barbara Plank, Rico Sennrich, Chrysoula Zerva, Wilker Aziz
     conference_short: Preprint
     conference: Preprint
     pdf: https://arxiv.org/pdf/2307.15703
