@@ -6,7 +6,7 @@ layout: homepage
 
 Hi this is Haau-Sing Li/Xiaocheng Li/李效丞/이효성!
 
-I am currently an [ELLIS PhD](https://ellis.eu/phd-postdoc) student, affiliated with [UKP Lab @ TU Darmstadt](https://www.ukp.tu-darmstadt.de/) (with **Iryna Gurevych**) and [SARDINE Lab @ Instituto de Telecomunicações](https://sardine-lab.github.io/) (with **André Martins**, as part of [Lisbon ELLIS Unit](https://lumlis.tecnico.ulisboa.pt/)). Since Jan. 2026, I have been a **Research Intern** working on **Pre-Training** at [IQuest Research](https://github.com/IQuestLab). Previously, I completed a research internship at the **TikTok AI Innovation Center** (Jan. 2025 – Aug. 2025).
+I am currently an [ELLIS PhD](https://ellis.eu/phd-postdoc) student, affiliated with [UKP Lab @ TU Darmstadt](https://www.ukp.tu-darmstadt.de/) (with **Iryna Gurevych**) and [SARDINE Lab @ Instituto de Telecomunicações](https://sardine-lab.github.io/) (with **André Martins**, as part of [Lisbon ELLIS Unit](https://lumlis.tecnico.ulisboa.pt/)). During my time in Lisbon, I was also fortunate to be mentored by **[Patrick Fernandes](https://coderpat.github.io/)**. Since Jan. 2026, I have been a **Research Intern** working on **Pre-Training** at [IQuest Research](https://github.com/IQuestLab). Previously, I completed a research internship at the **TikTok AI Innovation Center** (Jan. 2025 – Aug. 2025).
 
 My research revolves around **Pre-Training**, **Code Generation**, **Test-Time Compute**, and **Reasoning**. I have a decent level of confidence that the domain knowledge of code generation can be used to improve the performance of language models with respect to reasoning, problem-solving, agent-related tasks, and more.
 
