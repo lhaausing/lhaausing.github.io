@@ -8,3 +8,5 @@ layout: homepage
   <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time></p>
   {{ content }}
 </article>
+
+{% include comments.html %}

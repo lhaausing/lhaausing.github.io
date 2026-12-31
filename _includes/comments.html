@@ -1,0 +1,54 @@
+{% if site.waline.server_url and site.waline.server_url != "" and page.comments != false %}
+<div class="blog-comments" role="region" aria-label="Comments">
+  <hr>
+  <h2>Comments / <span lang="zh-CN">留言</span></h2>
+  <div id="waline"></div>
+</div>
+<style>
+  .blog-comments {
+    margin-top: 2rem;
+  }
+  :root {
+    --waline-theme-color: #043361;
+    --waline-active-color: #39c;
+    --waline-bgcolor: #ffffff;
+    --waline-bgcolor-light: #f8f8f8;
+    --waline-border-color: #e5e5e5;
+    --waline-color: #595959;
+    --waline-info-color: #777777;
+  }
+  {% if site.auto_dark_mode %}
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --waline-theme-color: #3eb7f0;
+      --waline-active-color: #3eb7f0;
+      --waline-bgcolor: #20212b;
+      --waline-bgcolor-light: #2a2c38;
+      --waline-border-color: #3a3d4d;
+      --waline-color: #dadbdf;
+      --waline-info-color: #9ca3af;
+    }
+  }
+  {% endif %}
+</style>
+<script type="module">
+  import { init } from 'https://unpkg.com/@waline/client@v3/dist/waline.js';
+
+  init({
+    el: '#waline',
+    serverURL: {{ site.waline.server_url | jsonify }},
+    path: {{ page.url | relative_url | jsonify }},
+    dark: {% if site.auto_dark_mode %}'auto'{% else %}false{% endif %},
+    login: {{ site.waline.login | default: 'disable' | jsonify }},
+    meta: {% if site.waline.meta %}{{ site.waline.meta | jsonify }}{% else %}['nick']{% endif %},
+    requiredMeta: {% if site.waline.required_meta %}{{ site.waline.required_meta | jsonify }}{% else %}[]{% endif %},
+    {% if page.lang %}lang: {{ page.lang | jsonify }},{% endif %}
+    locale: {
+      placeholder: {{ site.waline.placeholder | default: 'Leave a comment (nickname is optional)...' | jsonify }},
+      nick: 'Alias / 昵称（选填）',
+    },
+    imageUploader: false,
+    search: false,
+  });
+</script>
+{% endif %}

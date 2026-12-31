@@ -53,6 +53,16 @@ defaults:
     values:
       layout: post
 
+# Blog comments (Waline v3)
+# Set server_url to your deployed Waline URL (e.g. https://your-waline.vercel.app) to enable comments.
+waline:
+  server_url: "https://lhaausing-waline.vercel.app"
+  login: "disable"
+  meta:
+    - nick
+  required_meta: []
+  placeholder: "留下一句话吧 / Leave a comment (alias is optional)..."
+
 # The following files will be removed from the generated website.
 exclude:
   - Gemfile

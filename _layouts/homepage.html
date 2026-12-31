@@ -31,6 +31,9 @@
     <link rel="stylesheet" href="{{ '/assets/css/style-no-dark-mode.css' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/publications-no-dark-mode.css' | relative_url }}">
     {% endif %}
+    {% if page.layout == "post" and page.comments != false and site.waline.server_url and site.waline.server_url != "" %}
+    <link rel="stylesheet" href="https://unpkg.com/@waline/client@v3/dist/waline.css" />
+    {% endif %}
 
   </head>
   <body>
